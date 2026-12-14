@@ -30,7 +30,9 @@ Um sistema web que acompanha cada propriedade do terreno à venda ou à locaçã
 - Finanças de pessoa física e jurídica
 - Frota de veículos: uso, manutenção e cobranças
 - Tarefas, agenda sincronizada com o calendário do celular e log de alterações
-- Leitura de documentos com IA para agilizar lançamentos
+- Leitura de documentos com IA para agilizar lançamentos, com fila de pendências e relatório
+- Treinamento guiado com voz, por perfil (usuário, supervisor e administrador)
+- Interface em português e inglês
 - Backups completos e agendados do banco de dados e do código
 
 ## Tecnologias
@@ -39,9 +41,11 @@ JavaScript · Cloudflare Workers · Cloudflare D1 (SQLite) · Google Apps Script
 
 ## Telas
 
-| Obras | Aluguéis | Frota |
-| --- | --- | --- |
-| ![](screenshots/02-obras.png) | ![](screenshots/03-alugueis.png) | ![](screenshots/04-frota.png) |
+| Treinamento guiado | Menu |
+| --- | --- |
+| ![](screenshots/02-treinamento.png) | ![](screenshots/03-menu.png) |
+
+*Valores e nomes ocultados nas imagens.*
 
 ## Demonstração
 
